@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+<rect width="640" height="300" rx="18" fill="#fff5df"/>
+<g font-family="Arial,sans-serif" fill="#282539" font-weight="600">
+<text x="28" y="47" font-size="30" fill="#282539">Reading a card ID</text>
+<text x="454" y="44" font-size="19" fill="#a6354d">JAVA STUDY</text>
+<rect x="30" y="76" width="136" height="196" rx="14" fill="white" stroke="#d5be99" stroke-width="2"/>
+<path d="M98 206C24 151 84 116 98 148C112 116 172 151 98 206" fill="#a6354d"/>
+<text x="45" y="115" font-size="28" fill="#a6354d">Q</text>
+<text x="126" y="253" font-size="28" fill="#a6354d">Q</text>
+<text x="196" y="108" font-size="34" fill="#282539">212</text>
+<text x="196" y="157" font-size="24" fill="#282539">212 / 100</text>
+<text x="196" y="205" font-size="24" fill="#282539">212 % 100</text>
+<text x="365" y="157" font-size="23" fill="#a6354d">2   →   H  (hearts)</text>
+<text x="365" y="205" font-size="23" fill="#a6354d">12 →   Q  (queen)</text>
+<text x="196" y="257" font-size="22" fill="#282539">Printed label</text>
+<text x="365" y="257" font-size="27" fill="#a6354d">HQ</text>
+</g>
+</svg>
